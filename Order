@@ -1,0 +1,13 @@
+Portfolio/
+├── index.html
+├── about.html
+├── work.html
+├── contact.html
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js
+└── projects/
+    ├── customer-insights.html
+    ├── reporting-automation.html
+    └── business-research.html
